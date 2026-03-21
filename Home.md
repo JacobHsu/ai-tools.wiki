@@ -8,4 +8,5 @@ Welcome to the ai-tools wiki!
 
 ## OpenClaw 
 
-[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)
+[Skill Vetter](https://clawhub.ai/spclaudehome/skill-vetter)  
+[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)  
