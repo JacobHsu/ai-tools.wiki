@@ -13,7 +13,7 @@ Welcome to the ai-tools wiki!
 
 ### Plugin 
 
-[finance-skills](https://github.com/himself65/finance-skills)  
+[finance-skills](https://github.com/himself65/finance-skills)  `/finance-skills:hormuz-strait`   
 
 ## OpenClaw 
 
