@@ -9,6 +9,7 @@ Welcome to the ai-tools wiki!
 
 [agency-agents](https://github.com/msitarzewski/agency-agents)  
 [claude-hud](https://github.com/jarrodwatts/claude-hud)  
+[Everything Claude Code](https://github.com/affaan-m/everything-claude-code/blob/main/docs/zh-TW/README.md)  
 
 ## OpenClaw 
 
