@@ -11,6 +11,10 @@ Welcome to the ai-tools wiki!
 [claude-hud](https://github.com/jarrodwatts/claude-hud)  
 [Everything Claude Code](https://github.com/affaan-m/everything-claude-code/blob/main/docs/zh-TW/README.md)  
 
+### Plugin 
+
+[finance-skills](https://github.com/himself65/finance-skills)  
+
 ## OpenClaw 
 
 [Skill Vetter](https://clawhub.ai/spclaudehome/skill-vetter)  
