@@ -11,6 +11,10 @@ Welcome to the ai-tools wiki!
 [claude-hud](https://github.com/jarrodwatts/claude-hud)  
 [Everything Claude Code](https://github.com/affaan-m/everything-claude-code/blob/main/docs/zh-TW/README.md)  
 
+### Skills
+
+[superpowers](https://github.com/obra/superpowers) An agentic skills framework  
+
 ### Plugin 
 
 [finance-skills](https://github.com/himself65/finance-skills)  `/finance-skills:hormuz-strait`   
