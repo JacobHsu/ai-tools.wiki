@@ -23,3 +23,8 @@ Welcome to the ai-tools wiki!
 
 [Skill Vetter](https://clawhub.ai/spclaudehome/skill-vetter)  
 [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)  
+
+
+## Lang chain
+
+[Flowise - Build AI Agents, Visually](https://flowiseai.com/)  
