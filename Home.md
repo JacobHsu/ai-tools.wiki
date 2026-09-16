@@ -19,6 +19,10 @@ Welcome to the ai-tools wiki!
 
 [finance-skills](https://github.com/himself65/finance-skills)  `/finance-skills:hormuz-strait`   
 
+### Prompt
+
+[Cinematique](https://vvsvs.pro/cinematique) 電影攝影提示詞  
+
 ## OpenClaw 
 
 [Skill Vetter](https://clawhub.ai/spclaudehome/skill-vetter)  
